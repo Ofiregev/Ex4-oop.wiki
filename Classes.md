@@ -12,7 +12,7 @@ This class saves every list of the vertexes that exist in the graph.
 We decided to match this object with a dictionary data structure for access to every node information with his exclusive key by O(1) Complexity.
 Each key is a node id and each value is a node data (e.g {0:(id: 0, pos:(1,1,1)).
 
-This class saves all the basic data about the inserted graph and it allowed for the user to add and remove edges and nodes.
+This class saves all the basic data about the inserted graph (class Node an Edge) and it allowed for the user to add and remove edges and nodes.
 ***
 ### 2: Algo class
 This class contains the "brain" of the game, it has the algorithms that need to be run on the given data and give back the best choices for the next station for each agent.
@@ -27,13 +27,40 @@ The algorithms:
 
 ***
 ### 3: startGame class:
-This class is based on the DiGraph class and on the Algo graph.
+This class is based on the DiGraph class and on the Algo graph.  
 
-We may say that if the Algo class is the "brain" of the project, this class is the "heart" of the project.
+We may say that if the Algo class is the "brain" of the project, this class is the "heart" of the project.  
 
-It has the connection to the server that run the game and bring all the data for start the game and for running the GUI presentation.
+The class holds the functions that update the game moves.  
+it’s has the connection to the server that runs the game and brings all the data about the current pokemon and agents information.  
+After it gets the new information from the server it updates it, and calculates for each agent what pokemon to take and what his next move.  
+**The structure the class contain:**
+* agent (dictionary): it contains the information about each agent playing in the game. the key is the id value of the agent.  { key -> id of agent: value -> agent (class)} 
 
-Except of bringing all the data from the client it main function is to take all the classes and link them. This is done by the function : "next_station" that it mission is to choose for each agent the best next vertex to go.
+* station (dictionary): for every agent, it holds a list of the next vertices to the chosen pokemon. { key -> id of agent: value -> [list of vertex from his current position]} 
+
+* pokemon (dictionary): it contains the information about each pokemon in the game.
+{ key -> position of the pokemon : value -> pokemon (class)} 
+
+
+**The function on this class:**
+- get_pokemon: get information from the server about the alive pokemons and update it on a dictionary: { key -> pos: value -> pokemon (class)}   
+
+- get_agent:  get information from the server about the agent, if there is a changes it will update the dictionary: { key -> id of agent: value -> agent (class)}   
+
+- check_catch: iterate of all the pokemon on the server and update the dictionary “pokemon”
+It is our “double check” success catching pokemon.     
+
+- find_pok : found for agent what is the best pokemon to take.  
+
+- next_station: iterate the agents and they reach the vertex, find the best pokemon to take, and move him to the next vertex respectively.  
+
+***  
+**GUI presentation:**  
+We represent the game on the screen using pygame.  
+In this class we have a loop that checks if the game is still running and calls a function from the ‘startGame’ class to run and update it.    
+
+<a href="https://ibb.co/CsfCSJN"><img src="https://i.ibb.co/2YTVp8m/case0.jpg" alt="case0" border="0"></a>  
 ***
 ## The auxiliary classes:
 

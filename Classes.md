@@ -1,3 +1,4 @@
+>UML diagram of the project: 
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/BwtgNyf/Ex4-uml.png" alt="Ex4-uml" border="0"></a>
 
@@ -46,10 +47,31 @@ I) “inEdge”: saves for every node the destination of the edge that goes from
 II) “outEdge”: saves for every node the src of the edge that goes to it, and its weight.
 each dictionary of the edge save the for other id node in the edge and the weight of the edge (e.g Node 1 {3:4.56, 0:7.98})
 ________________________________________
-### 3: Edge class
+### 2: Edge class
 The Edge object has 3 arguments:
 The source node.
 The destination node.
 The weight of the edge.
 Each edge is saved in the fit node and the fit dictionary (inEdge,outEdge..)
+***
+
+### 3:pokemon class
+The Pokemon object has 7 arguments:
+1)	info – all the data from the client in a list.
+2)	The value of the pokemon.
+3)	Position on the game board.
+4)	Edge-the edge the pokemon is on(define by the distance function in the "Algo" class).
+5)	Type- 1/-1, depend on the vertexes of the edge which the pokemon is on. (if the source vertex id is bigger than the destination vertex id the type is -1)
+6)	Taken- resembles the status of the pokemon.
+***
+
+### 4:Agent class
+The Pokemon object has 7 arguments:
+1)	info – all the data from the client in a list.
+2)	Src -the vertex id which the agent is on.
+3)	Dest-the vertex id which the position needs to go.
+4)	Speed
+5)	Busy-represent the status of the agent (if is on a mission already).
+6)	Pos-contains the pokemon position that taken.
+
 

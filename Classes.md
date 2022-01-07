@@ -105,4 +105,7 @@ The Pokemon object has 7 arguments:
 5)	Busy-represent the status of the agent (if is on a mission already).
 6)	Pos-contains the pokemon position that taken.
 
-
+***
+**Test class:**
+in this class we check the willingness of our function.  
+you can check and tset more event as much as you want (:  

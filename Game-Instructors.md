@@ -17,6 +17,6 @@ After initing the server from the command line with the number of the case we wa
 8)	Move the agents: this is the main method that “plays the game” - in order 
 for an Agent to grab a pokemon, the agent needs to be on the same (directed edge) & the server should be called (move) when the Agent is “close-enough” to the pokemon.
 
-9)	Get the game info (getInfo): returns the grade, and the number of moves of the current game. This data is printed at the end of each game.(We added this data of the screen og the GUI as you can see here)
+9)	Get the game info (getInfo): returns the grade, and the number of moves of the current game. This data is printed at the end of each game.(We added this data of the screen og the GUI as you can see [here](https://github.com/Ofiregev/Ex4-oop/wiki/UI-presentation#case-0))
 
 

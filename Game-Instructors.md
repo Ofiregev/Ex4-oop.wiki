@@ -1,4 +1,5 @@
 After initing the server from the command line with the number of the case we want to run, there are few function we can use to connect the server.
+<a href="https://ibb.co/2SGRz0F"><img src="https://i.ibb.co/ypHKzmN/2022-01-07-125411.jpg" alt="2022-01-07-125411" border="0"></a>
 
 1)	Get the underlining weighted (directed) graph (getGraph)
 

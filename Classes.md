@@ -26,7 +26,7 @@ The algorithms:
 3) "min_price" and "time_to_take"-Those function calculate the value of the path by considering the speed of the specific agent and the pokemon value.
 
 ***
-### 3:startGame class:
+### 3: startGame class:
 This class is based on the DiGraph class and on the Algo graph.
 
 We may say that if the Algo class is the "brain" of the project, this class is the "heart" of the project.
@@ -49,13 +49,17 @@ each dictionary of the edge save the for other id node in the edge and the weigh
 ________________________________________
 ### 2: Edge class
 The Edge object has 3 arguments:
+
 The source node.
+
 The destination node.
+
 The weight of the edge.
+
 Each edge is saved in the fit node and the fit dictionary (inEdge,outEdge..)
 ***
 
-### 3:pokemon class
+### 3: pokemon class
 The Pokemon object has 7 arguments:
 1)	info – all the data from the client in a list.
 2)	The value of the pokemon.
@@ -65,7 +69,7 @@ The Pokemon object has 7 arguments:
 6)	Taken- resembles the status of the pokemon.
 ***
 
-### 4:Agent class
+### 4: Agent class
 The Pokemon object has 7 arguments:
 1)	info – all the data from the client in a list.
 2)	Src -the vertex id which the agent is on.

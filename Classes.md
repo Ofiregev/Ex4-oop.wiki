@@ -1,4 +1,4 @@
->UML diagram of the project: 
+### UML diagram of the project: 
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/BwtgNyf/Ex4-uml.png" alt="Ex4-uml" border="0"></a>
 
@@ -34,7 +34,7 @@ We may say that if the Algo class is the "brain" of the project, this class is t
 The class holds the functions that update the game moves.  
 it’s has the connection to the server that runs the game and brings all the data about the current pokemon and agents information.  
 After it gets the new information from the server it updates it, and calculates for each agent what pokemon to take and what his next move.  
-**The structure the class contain:**
+**The structure of the class contain:**
 * agent (dictionary): it contains the information about each agent playing in the game. the key is the id value of the agent.  { key -> id of agent: value -> agent (class)} 
 
 * station (dictionary): for every agent, it holds a list of the next vertices to the chosen pokemon. { key -> id of agent: value -> [list of vertex from his current position]} 
@@ -43,7 +43,7 @@ After it gets the new information from the server it updates it, and calculates 
 { key -> position of the pokemon : value -> pokemon (class)} 
 
 
-**The function on this class:**
+**The function of this class:**
 - get_pokemon: get information from the server about the alive pokemons and update it on a dictionary: { key -> pos: value -> pokemon (class)}   
 
 - get_agent:  get information from the server about the agent, if there is a changes it will update the dictionary: { key -> id of agent: value -> agent (class)}   

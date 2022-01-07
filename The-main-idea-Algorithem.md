@@ -1,4 +1,4 @@
-For scoring the most points in the game We decide to use a greedy algorithm that finds for each agent what is the next best vertex (“station”) he should go to.
+For scoring the most points in the game we decided to use a greedy algorithm that finds for each agent what is the next best vertex (“station”) he should go to.
 
 When we thought about how to design our algorithm we thought about two main parameters:
 

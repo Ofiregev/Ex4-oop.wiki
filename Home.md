@@ -12,6 +12,6 @@ The pokemons appear on the edges and the agents need to go to the correct edge a
 
 All the information that we need for the game is given by a server that given by the team of course.  
 
-Except the implementation of the algorithm of the game, we asked to represent the game in a graphic interface, you can see the result here (: 
+Except the implementation of the algorithm of the game, we asked to represent the game in a graphic interface, you can see the result [here](https://youtu.be/CL6Q3a-h55A) (: 
 
 

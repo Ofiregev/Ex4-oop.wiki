@@ -2,7 +2,7 @@ After initing the server from the command line with the number of the case we wa
 
 1)	Get the underlining weighted (directed) graph (getGraph)
 
-2)	Get the list of Pokemons (getPokemons), e.g., {"Pokemons":[{"Pokemon":{"value":5.0,"type":-1,"pos":"35.197656770719604,32.10191878639921,0.0"}}]} where value is the weight (grade), type is positive if the edge_dest > edge_src (else negative), and pos is the 2D position of it (we found the exact edge by the distance function in thr Algo class).
+2)	Get the list of Pokemons (getPokemons), e.g., {"Pokemons":[{"Pokemon":{"value":5.0,"type":-1,"pos":"35.197656770719604,32.10191878639921,0.0"}}]} where value is the weight (grade), type is positive if the edge_dest > edge_src (else negative), and pos is the 2D position of it (we found the exact edge by the distance function in thr [Algo](https://github.com/Ofiregev/Ex4-oop/wiki/Classes#2-algo-class) class).
 
 3)	Get a list of all the Agents (in case an agent is on a node its “dest” is -1).
 

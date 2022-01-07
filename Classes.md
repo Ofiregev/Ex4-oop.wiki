@@ -1,4 +1,4 @@
-### UML diagram of the project: 
+## UML diagram of the project: 
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/BwtgNyf/Ex4-uml.png" alt="Ex4-uml" border="0"></a>
 

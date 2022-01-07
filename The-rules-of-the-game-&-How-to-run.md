@@ -12,4 +12,9 @@ Then the server sends us information about the graph (map) of the game,the time 
 4.You can see on the screen the game running.  
 5.When the game ends, it will print on the terminal the result points of the game.  
 
-<a href="https://ibb.co/2SGRz0F"><img src="https://i.ibb.co/ypHKzmN/2022-01-07-125411.jpg" alt="2022-01-07-125411" border="0"></a>  
+###A short clip of the gmae running
+
+you can see in the clip example of the running.
+
+[clip](https://youtu.be/CL6Q3a-h55A)
+

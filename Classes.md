@@ -106,6 +106,6 @@ The Pokemon object has 7 arguments:
 6)	Pos-contains the pokemon position that taken.
 
 ***
-**Test class:**  
+**Tests class:**  
 in this class we check the willingness of our function.  
-you can check and tset more event as much as you want (:  
+you can check and test more event as much as you want (:  

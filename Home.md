@@ -1,6 +1,10 @@
 This project is the last assignment of the object-oriented course.
 
 @Authers Aviad Gilboa & Ofir Regev
+
+<a href="https://ibb.co/QvD621B"><img src="https://i.ibb.co/pjh3t9D/pokemon-logo.jpg" alt="pokemon-logo" border="0"></a>
+
+
 # Ex4
 In this assignment we asked to design a "Pokemon game", this by using a weighted directed graph, a set of "Agents", and pokemons. 
  
